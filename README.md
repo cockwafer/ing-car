@@ -98,7 +98,24 @@ public/
 
 ## Публикация
 
-На VPS с Bun:
+Постоянная версия (GitHub Pages, работает без включённого компьютера):
+
+**https://cockwafer.github.io/ing-car/**
+
+Исходники: https://github.com/cockwafer/ing-car. Сайт раздаётся из ветки `main`,
+папка `docs/`. Обновление после правок:
+
+```bash
+bun run build
+rm -rf docs && cp -r dist docs && touch docs/.nojekyll
+git add -A && git commit -m "update" && git push
+```
+
+На GitHub Pages нет Bun-сервера, поэтому форма бронирования не пишет в
+`data/bookings.jsonl`, а открывает WhatsApp с уже заполненным текстом заявки.
+Локально (`bun run start`) форма по-прежнему сохраняет заявки через `/api/book`.
+
+На VPS с Bun (полноценный вариант с API):
 
 ```bash
 bun install --production
@@ -107,14 +124,6 @@ PORT=3000 bun run start   # держите под systemd/pm2
 ```
 
 Сверху — Caddy или nginx с HTTPS и проксированием на `127.0.0.1:3000`.
-Для быстрого показа клиенту:
-
-```bash
-ngrok config add-authtoken <TOKEN>   # токен из dashboard.ngrok.com
-ngrok http 3000
-```
-
-Без authtoken ngrok v3 туннель не поднимет (`ERR_NGROK_4018`).
 
 ## Проверено
 

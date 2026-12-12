@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "taste-ui": {
+      "commit": "a74f10f1e37351d116dce6a5521f740e7c1ee5e1",
+      "computedHash": "72585aa379461499fe72f0084f951c959d779d5eb80f6d8f6fb31baf858823d3",
+      "skillPath": "skills/taste-ui/SKILL.md",
+      "source": "Breadstick-Crumbs/taste-ui",
+      "sourceType": "github"
+    },
+    "ui-ux-pro-max": {
+      "commit": "358f57a886173611e4b32bcfb15f27328f20ec76",
+      "computedHash": "ad0fde209f1830bdf4f212eb8c32f03a860b989e6e4af4b1f334be83f7bb97bc",
+      "skillPath": "cli-tool/components/skills/creative-design/ui-ux-pro-max/SKILL.md",
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

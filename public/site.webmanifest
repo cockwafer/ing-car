@@ -1,0 +1,18 @@
+{
+  "name": "ING CAR — прокат авто в Ингушетии",
+  "short_name": "ING CAR",
+  "description": "Прокат авто люкс и эконом класса в Ингушетии: посуточно, с водителем, на свадьбы и мероприятия.",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0A0C0A",
+  "theme_color": "#0A0C0A",
+  "icons": [
+    {
+      "src": "brand/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
